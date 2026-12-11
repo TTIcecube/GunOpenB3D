@@ -1,4 +1,4 @@
-# OpenB3D
+# GunOpenB3D
 
 OpenB3D 1.42 is a library to implement easy 3D commands over OpenGL.
 
